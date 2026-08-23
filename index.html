@@ -1,0 +1,1606 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Dream Homes | Real Estate</title>
+
+
+    <!-- Bootstrap CSS -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="agent.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+
+    <div class="container">
+
+        <a
+            class="navbar-brand fw-bold fs-3 text-primary"
+            href="#"
+        >
+
+            <i class="fa-solid fa-house"></i>
+
+            Dream Homes
+
+        </a>
+
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+        >
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div
+            class="collapse navbar-collapse"
+            id="navbarMenu"
+        >
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link active"
+                        href="#home"
+                    >
+                        Home
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="#properties"
+                    >
+                        Properties
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="#agents"
+                    >
+                        Agents
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="#about"
+                    >
+                        About
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="#contact"
+                    >
+                        Contact
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+    id="home"
+    class="hero d-flex align-items-center text-center"
+>
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <h1 class="display-2 fw-bold text-white">
+
+                    Find Your Dream Home
+
+                </h1>
+
+
+                <p class="lead text-white mt-4">
+
+                    Explore thousands of premium properties
+                    with trusted agents.
+
+                    Buy, sell, or rent your perfect home today.
+
+                </p>
+
+
+                <a
+                    href="#properties"
+                    class="btn btn-primary btn-lg px-5 mt-3"
+                >
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    Find Property
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SEARCH
+===================================================== -->
+
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="text-center text-primary fw-bold mb-5">
+
+            Search Your Dream Property
+
+        </h2>
+
+
+        <div class="row g-3 justify-content-center">
+
+
+            <!-- Location -->
+
+            <div class="col-md-3">
+
+                <select
+                    id="location"
+                    class="form-select form-select-lg"
+                >
+
+                    <option value="">
+                        Select Location
+                    </option>
+
+                    <option value="Lahore">
+                        Lahore
+                    </option>
+
+                    <option value="Multan">
+                        Multan
+                    </option>
+
+                    <option value="Islamabad">
+                        Islamabad
+                    </option>
+
+                    <option value="Karachi">
+                        Karachi
+                    </option>
+
+                    <option value="Rawalpindi">
+                        Rawalpindi
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Property Type -->
+
+            <div class="col-md-3">
+
+                <select
+                    id="propertyType"
+                    class="form-select form-select-lg"
+                >
+
+                    <option value="">
+                        Property Type
+                    </option>
+
+                    <option value="House">
+                        House
+                    </option>
+
+                    <option value="Apartment">
+                        Apartment
+                    </option>
+
+                    <option value="Villa">
+                        Villa
+                    </option>
+
+                    <option value="Plot">
+                        Plot
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Price -->
+
+            <div class="col-md-3">
+
+                <select
+                    id="priceRange"
+                    class="form-select form-select-lg"
+                >
+
+                    <option value="">
+                        Price Range
+                    </option>
+
+                    <option value="25-35">
+                        25 Lakh - 35 Lakh
+                    </option>
+
+                    <option value="35-45">
+                        35 Lakh - 45 Lakh
+                    </option>
+
+                    <option value="45-60">
+                        45 Lakh - 60 Lakh
+                    </option>
+
+                    <option value="60-100">
+                        60 Lakh - 1 Crore
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Search Button -->
+
+            <div class="col-md-2">
+
+                <button
+                    id="searchBtn"
+                    class="btn btn-primary btn-lg w-100"
+                >
+
+                    <i class="fa-solid fa-search"></i>
+
+                    Search
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="searchResult"
+            class="text-center mt-4 fw-bold"
+        ></div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROPERTIES
+===================================================== -->
+
+<section
+    id="properties"
+    class="py-5"
+>
+
+    <div class="container">
+
+        <h2 class="text-center text-primary fw-bold mb-5">
+
+            Featured Properties
+
+        </h2>
+
+
+        <div class="row g-4">
+
+
+            <!-- PROPERTY 1 -->
+
+            <div
+                class="col-lg-4 col-md-6 property-item"
+                data-location="Islamabad"
+                data-type="Villa"
+                data-price="100"
+            >
+
+                <div class="card property-card h-100 shadow-sm">
+
+                    <img
+                        src="house1.jpg"
+                        class="card-img-top property-image"
+                        alt="Luxury Villa"
+                    >
+
+
+                    <div class="card-body">
+
+                        <h3 class="card-title text-primary">
+
+                            Luxury Villa
+
+                        </h3>
+
+
+                        <h4 class="text-primary">
+
+                            1 Crore
+
+                        </h4>
+
+
+                        <p>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Faisal Town, Islamabad
+
+                        </p>
+
+
+                        <p>
+
+                            <i class="fa-solid fa-bed"></i>
+
+                            10 Bedrooms
+
+                            <span class="mx-2">|</span>
+
+                            <i class="fa-solid fa-bath"></i>
+
+                            4 Bathrooms
+
+                        </p>
+
+
+                        <button
+                            class="btn btn-primary view-details"
+                            data-property="Luxury Villa"
+                        >
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROPERTY 2 -->
+
+            <div
+                class="col-lg-4 col-md-6 property-item"
+                data-location="Rawalpindi"
+                data-type="Apartment"
+                data-price="200"
+            >
+
+                <div class="card property-card h-100 shadow-sm">
+
+                    <img
+                        src="house3.jpg"
+                        class="card-img-top property-image"
+                        alt="Modern Apartment"
+                    >
+
+
+                    <div class="card-body">
+
+                        <h3 class="card-title text-primary">
+
+                            Modern Apartment
+
+                        </h3>
+
+
+                        <h4 class="text-primary">
+
+                            2 Crore
+
+                        </h4>
+
+
+                        <p>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Bahria Town Phase 8, Rawalpindi
+
+                        </p>
+
+
+                        <p>
+
+                            <i class="fa-solid fa-bed"></i>
+
+                            3 Bedrooms
+
+                            <span class="mx-2">|</span>
+
+                            <i class="fa-solid fa-bath"></i>
+
+                            2 Bathrooms
+
+                        </p>
+
+
+                        <button
+                            class="btn btn-primary view-details"
+                            data-property="Modern Apartment"
+                        >
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROPERTY 3 -->
+
+            <div
+                class="col-lg-4 col-md-6 property-item"
+                data-location="Multan"
+                data-type="House"
+                data-price="200"
+            >
+
+                <div class="card property-card h-100 shadow-sm">
+
+                    <img
+                        src="house2.jpg"
+                        class="card-img-top property-image"
+                        alt="Family House"
+                    >
+
+
+                    <div class="card-body">
+
+                        <h3 class="card-title text-primary">
+
+                            Family House
+
+                        </h3>
+
+
+                        <h4 class="text-primary">
+
+                            2 Crore
+
+                        </h4>
+
+
+                        <p>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Sultan Colony, Multan
+
+                        </p>
+
+
+                        <p>
+
+                            <i class="fa-solid fa-bed"></i>
+
+                            5 Bedrooms
+
+                            <span class="mx-2">|</span>
+
+                            <i class="fa-solid fa-bath"></i>
+
+                            3 Bathrooms
+
+                        </p>
+
+
+                        <button
+                            class="btn btn-primary view-details"
+                            data-property="Family House"
+                        >
+
+                            View Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     WHY CHOOSE US
+===================================================== -->
+
+<section
+    id="about"
+    class="py-5 bg-light"
+>
+
+    <div class="container">
+
+        <h2 class="text-center text-primary fw-bold mb-5">
+
+            Why Choose Us?
+
+        </h2>
+
+
+        <div class="row g-4">
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="card text-center h-100 border-0 shadow-sm p-4">
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-house"></i>
+
+                    </div>
+
+
+                    <h4 class="text-primary">
+
+                        Wide Range
+
+                    </h4>
+
+
+                    <p>
+
+                        Choose from apartments, villas,
+                        houses and commercial properties.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="card text-center h-100 border-0 shadow-sm p-4">
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                    </div>
+
+
+                    <h4 class="text-primary">
+
+                        Trusted Agents
+
+                    </h4>
+
+
+                    <p>
+
+                        Work with experienced and
+                        professional real estate agents.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="card text-center h-100 border-0 shadow-sm p-4">
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-star"></i>
+
+                    </div>
+
+
+                    <h4 class="text-primary">
+
+                        Verified Properties
+
+                    </h4>
+
+
+                    <p>
+
+                        Find reliable and carefully
+                        verified properties.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="card text-center h-100 border-0 shadow-sm p-4">
+
+                    <div class="feature-icon">
+
+                        <i class="fa-solid fa-headset"></i>
+
+                    </div>
+
+
+                    <h4 class="text-primary">
+
+                        24/7 Support
+
+                    </h4>
+
+
+                    <p>
+
+                        Our team is available to help
+                        throughout your property journey.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     AGENTS
+===================================================== -->
+
+<section
+    id="agents"
+    class="py-5"
+>
+
+    <div class="container">
+
+        <h2 class="text-center text-primary fw-bold mb-5">
+
+            Meet Our Agents
+
+        </h2>
+
+
+        <div class="row g-4 justify-content-center">
+
+
+            <!-- Agent 1 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card agent-card text-center h-100 shadow-sm p-4">
+
+                    <img
+                        src="agent1.jpg"
+                        class="agent-image mx-auto"
+                        alt="John Smith"
+                    >
+
+
+                    <h3 class="text-primary mt-3">
+
+                        John Smith
+
+                    </h3>
+
+
+                    <h6 class="text-primary">
+
+                        Senior Property Agent
+
+                    </h6>
+
+
+                    <p>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        +92 348 5483644
+
+                    </p>
+
+
+                    <p>
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        john34@gmail.com
+
+                    </p>
+
+
+                    <div>
+
+                        <a
+                            href="#"
+                            class="btn btn-primary btn-sm"
+                        >
+                            Facebook
+                        </a>
+
+                        <a
+                            href="#"
+                            class="btn btn-outline-primary btn-sm"
+                        >
+                            LinkedIn
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Agent 2 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card agent-card text-center h-100 shadow-sm p-4">
+
+                    <img
+                        src="agent2.jpg"
+                        class="agent-image mx-auto"
+                        alt="Waheed"
+                    >
+
+
+                    <h3 class="text-primary mt-3">
+
+                        Waheed
+
+                    </h3>
+
+
+                    <h6 class="text-primary">
+
+                        Property Consultant
+
+                    </h6>
+
+
+                    <p>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        +92 348 54836474
+
+                    </p>
+
+
+                    <p>
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        waheed545@gmail.com
+
+                    </p>
+
+
+                    <div>
+
+                        <a
+                            href="#"
+                            class="btn btn-primary btn-sm"
+                        >
+                            Facebook
+                        </a>
+
+                        <a
+                            href="#"
+                            class="btn btn-outline-primary btn-sm"
+                        >
+                            LinkedIn
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Agent 3 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card agent-card text-center h-100 shadow-sm p-4">
+
+                    <img
+                        src="agent3.jpg"
+                        class="agent-image mx-auto"
+                        alt="Michael Brown"
+                    >
+
+
+                    <h3 class="text-primary mt-3">
+
+                        Michael Brown
+
+                    </h3>
+
+
+                    <h6 class="text-primary">
+
+                        Sales Manager
+
+                    </h6>
+
+
+                    <p>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        +92 348 647364
+
+                    </p>
+
+
+                    <p>
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        michael833@gmail.com
+
+                    </p>
+
+
+                    <div>
+
+                        <a
+                            href="#"
+                            class="btn btn-primary btn-sm"
+                        >
+                            Facebook
+                        </a>
+
+                        <a
+                            href="#"
+                            class="btn btn-outline-primary btn-sm"
+                        >
+                            LinkedIn
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CLIENT REVIEWS
+===================================================== -->
+
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="text-center text-primary fw-bold mb-5">
+
+            What Our Clients Say
+
+        </h2>
+
+
+        <div class="row g-4 justify-content-center">
+
+
+            <!-- Client 1 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card text-center h-100 shadow-sm p-4">
+
+                    <img
+                        src="IMG_20260804_081849.jpg"
+                        class="client-image mx-auto"
+                        alt="James Wilson"
+                    >
+
+
+                    <h3 class="mt-3 text-primary">
+
+                        James Wilson
+
+                    </h3>
+
+
+                    <h6>
+
+                        Home Buyer
+
+                    </h6>
+
+
+                    <div class="stars">
+
+                        ⭐⭐⭐⭐⭐
+
+                    </div>
+
+
+                    <p>
+
+                        "The team helped me find my dream
+                        home quickly. The entire buying process
+                        was smooth and professional."
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Client 2 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card text-center h-100 shadow-sm p-4">
+
+                    <img
+                        src="photo1.jpg"
+                        class="client-image mx-auto"
+                        alt="Sarah Johnson"
+                    >
+
+
+                    <h3 class="mt-3 text-primary">
+
+                        Sarah Johnson
+
+                    </h3>
+
+
+                    <h6>
+
+                        Property Investor
+
+                    </h6>
+
+
+                    <div class="stars">
+
+                        ⭐⭐⭐⭐⭐
+
+                    </div>
+
+
+                    <p>
+
+                        "Excellent services, trusted agents
+                        and amazing property options.
+                        Highly recommended."
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Client 3 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card text-center h-100 shadow-sm p-4">
+
+                    <img
+                        src="agent3.jpg"
+                        class="client-image mx-auto"
+                        alt="David Brown"
+                    >
+
+
+                    <h3 class="mt-3 text-primary">
+
+                        David Brown
+
+                    </h3>
+
+
+                    <h6>
+
+                        Apartment Buyer
+
+                    </h6>
+
+
+                    <div class="stars">
+
+                        ⭐⭐⭐⭐⭐
+
+                    </div>
+
+
+                    <p>
+
+                        "I sold my apartment within a week.
+                        Great experience from start to finish."
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section
+    id="contact"
+    class="py-5"
+>
+
+    <div class="container">
+
+        <h2 class="text-center text-primary fw-bold mb-5">
+
+            Contact Us
+
+        </h2>
+
+
+        <div class="row g-5">
+
+
+            <!-- Contact Info -->
+
+            <div class="col-lg-5">
+
+                <h3 class="text-primary">
+
+                    Get In Touch
+
+                </h3>
+
+
+                <p class="mt-4">
+
+                    <i class="fa-solid fa-location-dot text-primary"></i>
+
+                    546 Main Street, Islamabad, Pakistan
+
+                </p>
+
+
+                <p>
+
+                    <i class="fa-solid fa-phone text-primary"></i>
+
+                    +92 345 839488
+
+                </p>
+
+
+                <p>
+
+                    <i class="fa-solid fa-envelope text-primary"></i>
+
+                    info@dreamhomes.com
+
+                </p>
+
+
+                <p>
+
+                    <i class="fa-solid fa-clock text-primary"></i>
+
+                    Mon - Sat: 9:00 AM - 6:00 PM
+
+                </p>
+
+            </div>
+
+
+
+            <!-- Form -->
+
+            <div class="col-lg-7">
+
+                <form id="contactForm">
+
+                    <input
+                        type="text"
+                        id="name"
+                        class="form-control mb-3"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+
+                    <input
+                        type="email"
+                        id="email"
+                        class="form-control mb-3"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        class="form-control mb-3"
+                        placeholder="03XXXXXXXXX"
+                    >
+
+
+                    <textarea
+                        id="message"
+                        rows="6"
+                        class="form-control mb-3"
+                        placeholder="Write your message"
+                        required
+                    ></textarea>
+
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary btn-lg"
+                    >
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                        Send Message
+
+                    </button>
+
+
+                    <div
+                        id="formMessage"
+                        class="mt-3 fw-bold"
+                    ></div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="bg-dark text-white pt-5">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+
+            <!-- About -->
+
+            <div class="col-lg-4">
+
+                <h3>
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dream Homes
+
+                </h3>
+
+
+                <p class="text-secondary">
+
+                    Helping you find your dream property
+                    with trusted agents and premium real
+                    estate services.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- Quick Links -->
+
+            <div class="col-lg-2">
+
+                <h5>
+                    Quick Links
+                </h5>
+
+
+                <ul class="list-unstyled">
+
+                    <li>
+                        <a
+                            href="#home"
+                            class="text-secondary text-decoration-none"
+                        >
+                            Home
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a
+                            href="#properties"
+                            class="text-secondary text-decoration-none"
+                        >
+                            Properties
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a
+                            href="#agents"
+                            class="text-secondary text-decoration-none"
+                        >
+                            Agents
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a
+                            href="#about"
+                            class="text-secondary text-decoration-none"
+                        >
+                            About
+                        </a>
+                    </li>
+
+
+                    <li>
+                        <a
+                            href="#contact"
+                            class="text-secondary text-decoration-none"
+                        >
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Property Types -->
+
+            <div class="col-lg-3">
+
+                <h5>
+                    Property Types
+                </h5>
+
+
+                <ul class="list-unstyled">
+
+                    <li class="text-secondary">
+                        Luxury Villa
+                    </li>
+
+                    <li class="text-secondary">
+                        Apartment
+                    </li>
+
+                    <li class="text-secondary">
+                        Office
+                    </li>
+
+                    <li class="text-secondary">
+                        Commercial Shop
+                    </li>
+
+                    <li class="text-secondary">
+                        Farm House
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Social -->
+
+            <div class="col-lg-3">
+
+                <h5>
+                    Follow Us
+                </h5>
+
+
+                <a
+                    href="#"
+                    class="btn btn-outline-light btn-sm m-1"
+                >
+
+                    <i class="fa-brands fa-facebook"></i>
+
+                    Facebook
+
+                </a>
+
+
+                <a
+                    href="#"
+                    class="btn btn-outline-light btn-sm m-1"
+                >
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                    Instagram
+
+                </a>
+
+
+                <a
+                    href="#"
+                    class="btn btn-outline-light btn-sm m-1"
+                >
+
+                    <i class="fa-brands fa-linkedin"></i>
+
+                    LinkedIn
+
+                </a>
+
+
+                <a
+                    href="#"
+                    class="btn btn-outline-light btn-sm m-1"
+                >
+
+                    <i class="fa-brands fa-youtube"></i>
+
+                    YouTube
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <hr class="mt-5">
+
+
+        <div class="text-center py-3">
+
+            <p class="mb-0 text-secondary">
+
+                © <span id="year"></span>
+                Dream Homes. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     PROPERTY MODAL
+===================================================== -->
+
+<div
+    class="modal fade"
+    id="propertyModal"
+    tabindex="-1"
+>
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5
+                    class="modal-title text-primary"
+                    id="modalTitle"
+                >
+                    Property Details
+                </h5>
+
+
+                <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                ></button>
+
+            </div>
+
+
+            <div class="modal-body">
+
+                <p id="modalDescription"></p>
+
+            </div>
+
+
+            <div class="modal-footer">
+
+                <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                >
+                    Close
+                </button>
+
+
+                <a
+                    href="#contact"
+                    class="btn btn-primary"
+                    data-bs-dismiss="modal"
+                >
+                    Contact Agent
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- Bootstrap JavaScript -->
+
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<!-- Your JavaScript -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

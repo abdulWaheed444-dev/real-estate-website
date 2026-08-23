@@ -1,0 +1,297 @@
+/* =====================================================
+   GENERAL
+===================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fafc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar-brand {
+    color: #1e3a8a !important;
+}
+
+.nav-link {
+    font-weight: 600;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #2563eb !important;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+    min-height: 90vh;
+
+    background:
+        linear-gradient(
+            rgba(15, 23, 42, 0.65),
+            rgba(15, 23, 42, 0.65)
+        ),
+        url("pixel1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero h1 {
+    text-shadow: 2px 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+
+/* =====================================================
+   PROPERTY CARDS
+===================================================== */
+
+.property-card {
+    border: none;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+}
+
+.property-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.15) !important;
+}
+
+.property-image {
+    width: 100%;
+    height: 240px;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.property-card:hover .property-image {
+    transform: scale(1.05);
+}
+
+.property-card .card-body {
+    padding: 25px;
+}
+
+.property-card h4 {
+    font-weight: bold;
+}
+
+
+/* =====================================================
+   WHY CHOOSE US
+===================================================== */
+
+.feature-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: auto auto 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 30px;
+}
+
+.feature-icon:hover {
+    background: #1d4ed8;
+
+    transform: scale(1.1);
+}
+
+
+/* =====================================================
+   AGENTS
+===================================================== */
+
+.agent-card {
+    border: none;
+
+    border-radius: 15px;
+
+    transition: 0.4s;
+}
+
+.agent-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.15) !important;
+}
+
+.agent-image {
+    width: 150px;
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #2563eb;
+}
+
+
+/* =====================================================
+   CLIENT REVIEWS
+===================================================== */
+
+.client-image {
+    width: 110px;
+    height: 110px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid #2563eb;
+}
+
+.stars {
+    color: #f59e0b;
+
+    font-size: 22px;
+
+    margin: 12px 0;
+}
+
+.testimonial-card {
+    transition: 0.4s;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px);
+}
+
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+.contact-info p {
+    font-size: 17px;
+
+    margin-bottom: 20px;
+}
+
+.contact-info i {
+    width: 25px;
+}
+
+.form-control {
+    padding: 14px;
+
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+    background: #0f172a !important;
+}
+
+footer a:hover {
+    color: #60a5fa !important;
+}
+
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.modal-content {
+    border-radius: 15px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+/* =====================================================
+   SEARCH RESULT
+===================================================== */
+
+#searchResult {
+    min-height: 25px;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 80vh;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+
+}
